@@ -1,0 +1,58 @@
+name: essay
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.3
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.3
+  carousel_slider: ^5.1.1
+  get: ^4.7.2
+  google_fonts: ^6.2.1
+  lottie: ^3.3.1
+  archive: ^4.0.7
+  cupertino_icons: ^1.0.8
+  flutter_stripe: ^11.5.0
+  http: ^1.4.0
+  fl_chart: ^1.0.0
+  intl: ^0.20.2
+  badges: ^3.1.2
+  image_picker: ^1.1.2
+  http_parser: ^4.1.2
+  permission_handler: ^11.0.1
+  geolocator: ^11.0.1
+  url_launcher: ^6.3.1
+  webview_flutter: ^4.7.0
+  webview_flutter_android: ^3.16.0
+  webview_flutter_wkwebview: ^3.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^4.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/card_logos/
+    - assets/astranaut.png
+    - assets/logo.png
+    - assets/images/

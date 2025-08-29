@@ -1,0 +1,54 @@
+Exemples de Commandes dans le Shell Django
+Voici quelques exemples de ce que vous pouvez faire dans le shell Django :
+
+Importer des Modèles : Vous pouvez importer vos modèles et interagir avec eux.
+
+Copier
+from core.models import Utilisateur, Produit
+
+# Lister tous les utilisateurs
+utilisateurs = Utilisateur.objects.all()
+for utilisateur in utilisateurs:
+    print(utilisateur.username, utilisateur.email)
+Créer un Nouvel Utilisateur : Vous pouvez créer un nouvel utilisateur.
+
+Copier
+nouvel_utilisateur = Utilisateur.objects.create_user(username='nouvel_utilisateur', email='nouvel@exemple.com', password='motdepasse')
+nouvel_utilisateur.save()
+Mettre à Jour un Utilisateur : Vous pouvez mettre à jour les informations d'un utilisateur.
+
+Copier
+utilisateur = Utilisateur.objects.get(email='ter@gmail.com')
+utilisateur.role = 'admin'
+utilisateur.save()
+Supprimer un Utilisateur : Vous pouvez supprimer un utilisateur.
+
+Copier
+utilisateur = Utilisateur.objects.get(email='ter@gmail.com')
+utilisateur.delete()
+Interagir avec d'autres Modèles : Vous pouvez également interagir avec d'autres modèles de votre application.
+
+Copier
+produits = Produit.objects.all()
+for produit in produits:
+    print(produit.titre, produit.prix)
+Conseils pour Utiliser le Shell Django
+
+# Mettre à jour le rôle de l'utilisateur
+utilisateur = Utilisateur.objects.get(email='ter@gmail.com')
+utilisateur.role = 'admin'
+utilisateur.save()
+
+# Rafraîchir l'objet utilisateur
+utilisateur = Utilisateur.objects.get(email='ter@gmail.com')
+print(f"Rôle après mise à jour : {utilisateur.role}")
+
+# Lister tous les utilisateurs pour vérifier les modifications
+utilisateurs = Utilisateur.objects.all()
+for utilisateur in utilisateurs:
+    print(utilisateur.username, utilisateur.email, utilisateur.role)
+Utilisez -v 2 pour plus de détails : Si vous souhaitez voir plus de détails sur les objets importés automatiquement, vous pouvez utiliser la commande python manage.py shell -v 2.
+
+Testez vos Fonctions : Vous pouvez également utiliser le shell pour tester des fonctions ou des méthodes que vous avez définies dans vos vues ou modèles.
+
+Le shell Django est un outil puissant pour le développement et le débogage, alors n'hésitez pas à l'utiliser pour explorer et tester votre application. Si vous avez des questions spécifiques ou si vous souhaitez de l'aide pour une tâche particulière, n'hésitez pas à demander !
